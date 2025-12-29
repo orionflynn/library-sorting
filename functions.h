@@ -1,0 +1,10 @@
+int number_of_digits(int);
+int get_digit(int, int);
+int reverse_number(int);
+bool is_book_number_valid(int);
+int find_max_2_consecutive_digits(int);
+int find_shelf_number(int, int);
+bool is_divisible_by_three(int);
+bool is_divisible_by_five(int);
+int sum_of_digits(int);
+int find_ring_number(int);
